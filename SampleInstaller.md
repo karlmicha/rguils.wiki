@@ -21,7 +21,7 @@ installer.install()                        # start installation
 installer.wait_until_finished()
 installer.finish()                         # close installer
 ```
-All images in this tutorial were taken on a Windows XP system, but the principles outlined here are mostly system independent. You should have some familiarity with Sikuli (you may want to read the SikuliOverview first). The article about [RobustGUIAutomation](RobustGUIAutomation.md) is recommended for further reading.
+All images in this tutorial were taken on a Windows XP system, but the principles outlined here are mostly system independent. You should have some familiarity with Sikuli (you may want to read the SikuliOverview first). The article about [RobustGUIAutomation](RobustGUIAutomation) is recommended for further reading.
 
 # Collecting images #
 
@@ -46,11 +46,11 @@ Finally, the Configure Shortcuts page contains checkboxes to select where shortc
 
 ![sikuliide3](images/sikuliide3.jpg)
 
-Note the naming scheme. The constants `IMG_BUTTON_`_NAME_`*`, `IMG_DISABLED_BUTTON_`_NAME_`*`, `IMG_CHECKED_BOX*` and `IMG_UNCHECKED_BOX*` are used by the [Images](Images.md) module to create dictionaries with images that can be used to create instances of [Buttons](Buttons.md) and [Checkboxes](Checkboxes.md).
+Note the naming scheme. The constants `IMG_BUTTON_`_NAME_`*`, `IMG_DISABLED_BUTTON_`_NAME_`*`, `IMG_CHECKED_BOX*` and `IMG_UNCHECKED_BOX*` are used by the [Images](Images) module to create dictionaries with images that can be used to create instances of [Buttons](Buttons) and [Checkboxes](Checkboxes).
 
 # Importing images #
 
-The SikuliImport and [Images](Images.md) modules make it easy to import images from a Sikuli project into our own sample installer module. All we have to do is create a settings.py file and place it in the sikuliimport directory:
+The SikuliImport and [Images](Images) modules make it easy to import images from a Sikuli project into our own sample installer module. All we have to do is create a settings.py file and place it in the sikuliimport directory:
 ```python
 """settings.py
    put this file in the sikuliimport directory
@@ -69,7 +69,7 @@ Now we can import the images as constants from the sikuliimport.projects module:
 ```python
 from sikuliimport.projects import IMG_INSTALLER_WELCOME
 ```
-Furthermore, the [Images](Images.md) module provides dictionaries with buttons, checkboxes and radio buttons by parsing the names of the image constants. These dictionaries are suitable to create objects using the [Buttons](Buttons.md) and [Checkboxes](Checkboxes.md) modules:
+Furthermore, the [Images](Images) module provides dictionaries with buttons, checkboxes and radio buttons by parsing the names of the image constants. These dictionaries are suitable to create objects using the [Buttons](Buttons) and [Checkboxes](Checkboxes) modules:
 ```python
 from seagull.images import IMG_BUTTONS
 
@@ -102,7 +102,7 @@ class Installer:
 
 The first step to interact with the installer window through Sikuli is to determine its size and location on the screen. Since the window size is fixed, we can simply measure it (for example, using the `selectRegion` function in the Sikuli IDE) and define two constants, `WINDOW_WIDTH` and `WINDOW_HEIGHT`.
 
-The location of the installer window on the screen may not be known a priori. The `AnchoredRegion` class (see [Util](Util.md)) and its subclass `AnchoredWindow` (see [Window](Window.md)) provide a convenient way to determine the location of a region on the screen by providing an _anchor image_, i.e. an image that occurs at a fixed offset to the top-left corner of the region.
+The location of the installer window on the screen may not be known a priori. The `AnchoredRegion` class (see [Util](Util)) and its subclass `AnchoredWindow` (see [Window](Window)) provide a convenient way to determine the location of a region on the screen by providing an _anchor image_, i.e. an image that occurs at a fixed offset to the top-left corner of the region.
 
 We import the anchor image from our installerimages Sikuli project and define two constants with the offset of the image in the installer window. Then we make the `Installer` class a subclass of `AnchoredWindow` and pass the anchor image, the window size and the anchor image offset to the `AnchoredWindow` `__init__` method. When the installer is launched, we call the `anchor` method, which waits for the anchor image to appear and then sets the window coordinates accordingly.
 ```python
@@ -137,7 +137,7 @@ class Installer(AnchoredWindow):
 
 # Using buttons #
 
-To automate the installer buttons, we use the [Buttons](Buttons.md) class. This class takes a dictionary object, where the keys are button names and each value is a list of different images of the same button, and locates all the buttons that exist in a specified region. The [Images](Images.md) module creates those dictionary objects automatically from the button images in our installerimages Sikuli project. The [Buttons](Buttons.md) class also determines if a button is disabled, if images of disabled buttons are provided.
+To automate the installer buttons, we use the [Buttons](Buttons) class. This class takes a dictionary object, where the keys are button names and each value is a list of different images of the same button, and locates all the buttons that exist in a specified region. The [Images](Images) module creates those dictionary objects automatically from the button images in our installerimages Sikuli project. The [Buttons](Buttons) class also determines if a button is disabled, if images of disabled buttons are provided.
 
 We restrict the button region to the lower area of the installer window. This speeds up searching for button images by Sikuli considerably and makes it a lot more robust. After all buttons on the installer welcome page have been identified by the `find_buttons` method, we wait until the Next button is enabled. This usually takes a few seconds while the installer is loading resources.
 ```python
@@ -181,7 +181,7 @@ class Installer(AnchoredWindow):
         self.buttons.find_buttons()
         self.buttons.waitUntilButtonIsEnabled('next', NEXT_BUTTON_ENABLED_TIMEOUT)
 ```
-Note the 'next' argument to `waitUntilButtonIsEnabled`: This is the key in the `IMG_BUTTONS` dictionary for the Next button images, and it is derived by the [Images](Images.md) module from the `IMG_BUTTON_NEXT*` constant names in our Sikuli project file.
+Note the 'next' argument to `waitUntilButtonIsEnabled`: This is the key in the `IMG_BUTTONS` dictionary for the Next button images, and it is derived by the [Images](Images) module from the `IMG_BUTTON_NEXT*` constant names in our Sikuli project file.
 
 Also, note that even though the Yes and No buttons are not used in the installer main window, for simplicity we use all button images for the main window buttons.
 
@@ -259,13 +259,13 @@ Then add the keyboard based navigation methods:
 ```
 Key-press events are generated in Sikuli by calling the `type` method on a region (the sikuli.Sikuli module also defines a `type` function, but we avoid this because if overrides the python built-in `type` function). Here, we call `type` on the `SCREEN` object.
 
-To ensure that the key-press events reach the installer window, and not some other application window, we call `setFocus` (see [Window](Window.md)), which gives the installer window focus by clicking on the window title bar (note that `Installer` is an indirect subclass of [Window](Window.md)). Giving the window focus explicitly is very useful when an `Installer` instance is created in a Jython command prompt and the navigation methods are called from there, because at the time we hit Enter the focus is on the Jython command window and not on the installer window.
+To ensure that the key-press events reach the installer window, and not some other application window, we call `setFocus` (see [Window](Window)), which gives the installer window focus by clicking on the window title bar (note that `Installer` is an indirect subclass of [Window](Window)). Giving the window focus explicitly is very useful when an `Installer` instance is created in a Jython command prompt and the navigation methods are called from there, because at the time we hit Enter the focus is on the Jython command window and not on the installer window.
 
 # Configuring Sikuli shortcuts #
 
 By default the Sikuli installer adds shortcuts to the Sikuli IDE on the user's desktop, in the Windows start menu, and in the quick launch toolbar. These can be disabled by unchecking one or more of the checkboxes on the Configure Shortcuts page.
 
-To automate the checkboxes, we use the `VerticalCheckboxList` class (see [Checkboxes](Checkboxes.md)). It accepts a dictionary with checkbox images (as provided by the [Images](Images.md) module) and identifies all checkboxes in a given region, and what their state (i.e. checked or unchecked) is. Add the following imports to the beginning of the file:
+To automate the checkboxes, we use the `VerticalCheckboxList` class (see [Checkboxes](Checkboxes)). It accepts a dictionary with checkbox images (as provided by the [Images](Images) module) and identifies all checkboxes in a given region, and what their state (i.e. checked or unchecked) is. Add the following imports to the beginning of the file:
 ```python
 from seagull.checkboxes import VerticalCheckboxList
 from seagull.images import IMG_BUTTONS, IMG_BUTTONS_DISABLED, IMG_CHECKBOXES
@@ -351,7 +351,7 @@ Then add the following methods to the `Installer` class:
         while not self.is_finished():
             waiting.wait()
 ```
-The `is_finished` method updates the buttons object in the `Installer` instance and checks whether the Finish button was found. The `wait_until_finished` method calls `is_finished` repeatedly, sleeping in between, until the Finish button is found or the maximum wait time is exceeded. In the latter case `TimeoutExceeded` is raised (see `Wait` in [Util](Util.md)).
+The `is_finished` method updates the buttons object in the `Installer` instance and checks whether the Finish button was found. The `wait_until_finished` method calls `is_finished` repeatedly, sleeping in between, until the Finish button is found or the maximum wait time is exceeded. In the latter case `TimeoutExceeded` is raised (see `Wait` in [Util](Util)).
 
 # Handling the confirmation popup window #
 
@@ -412,7 +412,7 @@ We can also modify the keyboard based cancel method to use the keyboard shortcut
 
 To close the installer window, you click Cancel, confirm and click Finish. You can also click on the Close button in the window title bar, which has the same effect of hitting Cancel when the Cancel button is enabled, and Finish when the Finish button is enabled.
 
-Since our `Installer` class is a subclass of [Window](Window.md) (by virtue of `AnchoredWindow`), it has a `close` method that clicks on the Close button in the window title bar. In order to shut down the installer without installing, it has to be called twice:
+Since our `Installer` class is a subclass of [Window](Window) (by virtue of `AnchoredWindow`), it has a `close` method that clicks on the Close button in the window title bar. In order to shut down the installer without installing, it has to be called twice:
 ```python
 installer = Installer(INSTALLER_EXE_PATH)
 installer.run()

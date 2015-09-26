@@ -26,16 +26,16 @@ For more information see the SikuliOverview.
 
 # List of RGUILS modules #
 
-  * [Buttons](Buttons.md): classes to model sets of buttons
-  * [Checkboxes](Checkboxes.md): classes to model sets of checkboxes and radio buttons
+  * [Buttons](Buttons): classes to model sets of buttons
+  * [Checkboxes](Checkboxes): classes to model sets of checkboxes and radio buttons
   * DialogueWindow: classes to model dialogue window hierarchies
-  * [Images](Images.md): creates dictionary objects with button images imported from Sikuli projects
+  * [Images](Images): creates dictionary objects with button images imported from Sikuli projects
   * OverlayWindow: classes to display overlay windows for debugging
-  * [Util](Util.md): utility functions and classes
-  * [Window](Window.md): an object-oriented API to interact with application windows
+  * [Util](Util): utility functions and classes
+  * [Window](Window): an object-oriented API to interact with application windows
   * WindowFlavor: OS specific window properties
-  * [WindowsXP](WindowsXP.md): definitions for Windows XP
+  * [WindowsXP](WindowsXP): definitions for Windows XP
   * WindowsVista: definitions for Windows Vista
-  * [Windows7](Windows7.md): definitions for Windows 7
+  * [Windows7](Windows7): definitions for Windows 7
   * WindowsUtil: utility functions for Windows operating systems
   * SikuliImport: import images and other symbols from Sikuli projects

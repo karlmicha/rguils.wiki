@@ -29,7 +29,7 @@ CHECKBOX_IMAGES = {
 }
 checkboxes = Checkboxes(CHECKBOX_IMAGES, region = app_window_region, orientation = 0)
 ```
-This defines a vertical row of checkboxes in the app\_window\_region (to define a horizontal row, use orientation = REGION\_SORT\_HORIZONTAL, defined in [Util](Util.md)). After the checkboxes are defined, they must be located in the region by calling find\_elements:
+This defines a vertical row of checkboxes in the app\_window\_region (to define a horizontal row, use orientation = REGION\_SORT\_HORIZONTAL, defined in [Util](Util)). After the checkboxes are defined, they must be located in the region by calling find\_elements:
 ```python
 checkboxes.find_elements()
 print 'found %d checkboxes' % checkboxes.length()
@@ -104,6 +104,6 @@ Subclass of RadioButtons to model a horizontal row of radio buttons.
 
 # See also #
 
-  * [Buttons](Buttons.md)
-  * [Images](Images.md)
+  * [Buttons](Buttons)
+  * [Images](Images)
   * SikuliImport

@@ -31,7 +31,7 @@ window.kill()      # uses the window title to kill the process that owns the win
 
 ### AnchoredWindow ###
 
-Models a window that covers an anchored region (see [Util](Util.md)). Unlike a window, the position and size of an anchored window is not specified when the instance is created (by passing a region), instead you have to call the anchor method to match the anchored window to an actual window on the screen. This means you can create an AnchoredWindow instance before the window is actually shown on the screen. After the window has appeared on the screen, you call the anchor method to set its position and size.
+Models a window that covers an anchored region (see [Util](Util)). Unlike a window, the position and size of an anchored window is not specified when the instance is created (by passing a region), instead you have to call the anchor method to match the anchored window to an actual window on the screen. This means you can create an AnchoredWindow instance before the window is actually shown on the screen. After the window has appeared on the screen, you call the anchor method to set its position and size.
 
 To create an anchored window instance, you specify the window title, the anchor image, the anchor image offset and the window size. If the anchor image is an image of the entire window, the offset and window size can be omitted.
 ```python
@@ -50,4 +50,4 @@ AnchoredWindow inherits all methods from Window and AnchoredRegion.
 
 # See also #
 
-  * AnchoredRegion in [Util](Util.md)
+  * AnchoredRegion in [Util](Util)

@@ -15,5 +15,5 @@ from seagull.os.windows7 import INTERNET_EXPLORER_PATH
 # See also #
 
   * WindowFlavor
-  * [WindowsXP](WindowsXP.md)
+  * [WindowsXP](WindowsXP)
   * WindowsVista

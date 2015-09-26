@@ -3,7 +3,7 @@
 
 # Introduction #
 
-The images module imports images of buttons, checkboxes and radio buttons from Sikuli projects and creates dictionaries in the form required by the classes to automate [Buttons](Buttons.md), [Checkboxes](Checkboxes.md) and radio buttons. The type of image (i.e. whether it is a button, a checkbox, etc.), the button label (e.g. OK, Cancel, Next) and the button state (enabled/disabled, checked/unchecked) is derived from the name of the constant with the image filename. For example, the following constant in a Sikuli project indicates a Next button with focus (the focus is ignored here):
+The images module imports images of buttons, checkboxes and radio buttons from Sikuli projects and creates dictionaries in the form required by the classes to automate [Buttons](Buttons), [Checkboxes](Checkboxes) and radio buttons. The type of image (i.e. whether it is a button, a checkbox, etc.), the button label (e.g. OK, Cancel, Next) and the button state (enabled/disabled, checked/unchecked) is derived from the name of the constant with the image filename. For example, the following constant in a Sikuli project indicates a Next button with focus (the focus is ignored here):
 ```python
 IMG_BUTTON_NEXT_FOCUS = '1270078045794.png'
 ```
@@ -44,7 +44,7 @@ clickAny(IMG_BUTTONS['cancel'])
 
 A dictionary object with images of disabled buttons. Similar to IMG\_BUTTONS, but uses constants named `IMG_DISABLED_BUTTON_name[_qualifier]`.
 
-Here's an example using IMG\_BUTTONS and IMG\_BUTTONS\_DISABLED to create a [Buttons](Buttons.md) object:
+Here's an example using IMG\_BUTTONS and IMG\_BUTTONS\_DISABLED to create a [Buttons](Buttons) object:
 ```python
 from seagull.images import IMG_BUTTONS, IMG_BUTTONS_DISABLED
 from seagull.buttons import Buttons

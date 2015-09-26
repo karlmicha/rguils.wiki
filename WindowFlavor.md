@@ -27,5 +27,5 @@ print 'Windows version: %s' % getWindowsVersion()
 
 # See also #
 
-  * [Window](Window.md)
-  * [WindowsXP](WindowsXP.md)
+  * [Window](Window)
+  * [WindowsXP](WindowsXP)

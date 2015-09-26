@@ -99,9 +99,9 @@ class AccountsWindow(DialogueWindow):
         else:
             SCREEN.click('ok_button.png')
 ```
-If a dialogue window also uses [Window](Window.md) as a base class, the default `_close()` method uses `Window.close()` to close the window, which clicks on the close button in the window title.
+If a dialogue window also uses [Window](Window) as a base class, the default `_close()` method uses `Window.close()` to close the window, which clicks on the close button in the window title.
 
-You can also override additional methods, `opening()`, `opened()`, `closing()` and `closed()`, that are called immediately before and after a window is opened respectively closed. An example where this is useful is to anchor an AnchoredWindow (see [Window](Window.md)) after it was opened, and to set the focus on a window before it is closed. Arguments that you pass to `open()` and `close()` are passed on to these methods as well. The default methods do nothing.
+You can also override additional methods, `opening()`, `opened()`, `closing()` and `closed()`, that are called immediately before and after a window is opened respectively closed. An example where this is useful is to anchor an AnchoredWindow (see [Window](Window)) after it was opened, and to set the focus on a window before it is closed. Arguments that you pass to `open()` and `close()` are passed on to these methods as well. The default methods do nothing.
 ```python
 from seagull.window import AnchoredWindow
 from sikuli.Sikuli import SCREEN
