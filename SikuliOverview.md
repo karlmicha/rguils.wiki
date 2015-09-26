@@ -11,7 +11,7 @@ Sikuli consists of Sikuli Script, a Jython module with a scripting API, and the 
 Sikuli determines the position of GUI elements, such as buttons and windows, on the screen by taking a screenshot and using fuzzy image matching algorithms to find the best matching occurrence of an image of the GUI element in the screen image. Once the position of the GUI element is known, Sikuli can create keyboard and mouse click events at that position to interact with the element.
 
 To interact with a particular button or other GUI element, you take an image of the button or GUI element (the Sikuli IDE provides a convenient way to do that) and call a function or method in Sikuli Script, passing the image file name as a function argument. For example, a simple Sikuli script to click a button on the screen could look like this:
-```
+```python
 from sikuli.Sikuli import click
 
 click('button.png')

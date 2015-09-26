@@ -8,7 +8,7 @@ The windowsvista module defines constants for Windows Vista specific properties,
 
 # Examples #
 
-```
+```python
 from seagull.os.windowsvista import INTERNET_EXPLORER_PATH
 ```
 

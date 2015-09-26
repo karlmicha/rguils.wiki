@@ -8,7 +8,7 @@ The windowsxp module defines constants for Windows XP specific properties, such 
 
 # Examples #
 
-```
+```python
 from seagull.os.windowsxp import INTERNET_EXPLORER_PATH
 ```
 

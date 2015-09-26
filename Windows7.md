@@ -8,7 +8,7 @@ The windows7 module defines constants for Windows 7 specific properties, such as
 
 # Examples #
 
-```
+```python
 from seagull.os.windows7 import INTERNET_EXPLORER_PATH
 ```
 

@@ -8,7 +8,7 @@ The windowflavor module defines window properties that depend on the operating s
 
 # Examples #
 
-```
+```python
 from seagull.windowflavor import WINDOW_TITLEBAR_HEIGHT
 ```
 
@@ -19,7 +19,7 @@ from seagull.windowflavor import WINDOW_TITLEBAR_HEIGHT
 ### getWindowsVersion ###
 
 Returns the Windows version. The return value is 'XP', 'Vista' or '7'.
-```
+```python
 from seagull.windowflavor import getWindowsVersion
 
 print 'Windows version: %s' % getWindowsVersion()

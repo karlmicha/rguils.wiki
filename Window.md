@@ -14,7 +14,7 @@ The window module provides classes to model windows for GUI automation. It provi
 The Window class models basic window functionality: minimizing, maximizing, closing and setting the focus on a window. In addition it allows you to kill the process that owns the window.
 
 To create a Window instance, you specify the region of the window on the screen and the window title. The region must include the title bar.
-```
+```python
 from sikuli.Sikuli import SCREEN
 from seagull.window import Window
 
@@ -34,7 +34,7 @@ window.kill()      # uses the window title to kill the process that owns the win
 Models a window that covers an anchored region (see [Util](Util.md)). Unlike a window, the position and size of an anchored window is not specified when the instance is created (by passing a region), instead you have to call the anchor method to match the anchored window to an actual window on the screen. This means you can create an AnchoredWindow instance before the window is actually shown on the screen. After the window has appeared on the screen, you call the anchor method to set its position and size.
 
 To create an anchored window instance, you specify the window title, the anchor image, the anchor image offset and the window size. If the anchor image is an image of the entire window, the offset and window size can be omitted.
-```
+```python
 from seagull.window import AnchoredWindow
 
 window = AnchoredWindow(title = 'Main Window', anchorimage = 'windowanchor.png',

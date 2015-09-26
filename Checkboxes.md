@@ -18,7 +18,7 @@ This class should not be used directly, instead use the Checkboxes and RadioButt
 ### Checkboxes ###
 
 Models a row or column of checkboxes.
-```
+```python
 from seagull.checkboxes import Checkboxes
 
 CHECKED_IMAGES = [IMG_CHECKBOX_CHECKED_1, IMG_CHECKBOX_CHECKED_2]
@@ -30,7 +30,7 @@ CHECKBOX_IMAGES = {
 checkboxes = Checkboxes(CHECKBOX_IMAGES, region = app_window_region, orientation = 0)
 ```
 This defines a vertical row of checkboxes in the app\_window\_region (to define a horizontal row, use orientation = REGION\_SORT\_HORIZONTAL, defined in [Util](Util.md)). After the checkboxes are defined, they must be located in the region by calling find\_elements:
-```
+```python
 checkboxes.find_elements()
 print 'found %d checkboxes' % checkboxes.length()
 
@@ -53,26 +53,26 @@ checkboxes.toggle(1)            # toggles the first checkbox
 checkboxes.set([1,2,3])         # checks the second, third and fourth checkbox and unchecks all other checkboxes
 ```
 To update a Checkboxes instance after a checkbox has been changed by an external event (e.g. some application logic), call update\_element:
-```
+```python
 checkboxes.update_element(2)    # updates the third checkbox
 ```
 You can also tell the instance what the current state of a checkbox is:
-```
+```python
 checkboxes.set_element_state(2, True)
 ```
 You can wait until a checkbox becomes checked or unchecked:
-```
+```python
 checkboxes.wait(2, checked = True, timeout = 15)
 ```
 If the optional parameter auto\_verify is set to True, the methods that click on checkboxes wait until the checkbox has changed on the screen. The timeout for this can be set using the optional timeout parameter. If a checkbox does not react to the click within the timeout, an Exception is raised.
-```
+```python
 checkboxes = Checkboxes(checkbox_images, region = app_window_region, orientation = 0, auto_verify = True, timeout = 5)
 ```
 
 ### VerticalCheckboxList ###
 
 Subclass of Checkboxes to model a vertical column of checkboxes.
-```
+```python
 from seagull.checkboxes import VerticalCheckboxList
 
 checkboxes = VerticalCheckboxList(checkbox_images, region = app_window_region)
@@ -85,7 +85,7 @@ Subclass of Checkboxes to model a horizontal row of checkboxes.
 ### RadioButtons ###
 
 Models a row or column of radio buttons. At most one radio button can be checked at a time. If a radio button is checked, any other radio button that was previously checked will be unchecked.
-```
+```python
 from seagull.checkboxes import RadioButtons
 
 radiobuttons = RadioButtons(RADIO_BUTTON_IMAGES, region = app_window_region, orientation = 0)

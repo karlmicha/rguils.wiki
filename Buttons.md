@@ -12,7 +12,7 @@ The buttons module provides an object-oriented API to interact with buttons in a
 ### Buttons ###
 
 Models a list (or set) of buttons. A button list is created by providing a dictionary object with one or more images for each button. The class locates all the buttons that exist in the specified region (which defaults to the screen). You can check which buttons exist, whether they are enabled or disabled, and click on them.
-```
+```python
 from seagull.buttons import Buttons
 
 NEXT_BUTTONS = [IMG_NEXT_BUTTON_1, IMG_NEXT_BUTTON_2, IMG_NEXT_BUTTON_3]
@@ -27,7 +27,7 @@ BUTTONS = {
 buttonlist = Buttons(BUTTONS, region = app_window_region)
 ```
 This defines three buttons (next, prev, cancel) in the app\_window\_region. After the buttons are defined, they must be located in the region by calling find\_buttons:
-```
+```python
 buttonlist.find_buttons()
 
 print 'found %d buttons' % buttonlist.button_count()
@@ -39,11 +39,11 @@ if buttonlist.exists_button('cancel'):
 Buttons are located by searching each button image in the specified region, and clustering matches that cover (approximately) the same region. Each region represents a button. The image with the highest match score in each region defines which button the region represents. Each button can exist only once. If two regions represent the same button, an Exception is raised.
 
 To click a button, simply call the click method with the button name:
-```
+```python
 buttonlist.click('next')
 ```
 An optional argument can be used to specify images of disabled buttons:
-```
+```python
 NEXT_BUTTONS_DISABLED = [IMG_NEXT_BUTTON_DISABLED]
 PREV_BUTTONS_DISABLED = [IMG_PREV_BUTTON_DISABLED]
 CANCEL_BUTTONS_DISABLED = [IMG_CANCEL_BUTTON_DISABLED]
@@ -55,7 +55,7 @@ DISABLED_BUTTONS = {
 buttonlist = Buttons(BUTTONS, DISABLED_BUTTONS, region = app_window_region)
 ```
 If the best match score for a disabled button image is higher than the best match score for a normal (non-disabled) image of the same button, the class assumes that the button is disabled. After locating buttons, you can check which buttons are enabled, and wait until all or specific buttons are enabled:
-```
+```python
 buttonlist.find_buttons()
 
 if buttonlist.all_buttons_enabled():
@@ -72,7 +72,7 @@ buttonlist.waitUntilButtonIsEnabled('next', 10)
 buttonlist.waitUntilAllButtonsEnabled(10)
 ```
 The wait methods update the button status (enabled/disabled) every second by searching for the button images within the region of a button. You can update the button status at any time:
-```
+```python
 # updates the status of the 'cancel' button
 buttonlist.update_button('cancel')
 

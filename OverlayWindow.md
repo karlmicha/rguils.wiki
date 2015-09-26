@@ -12,7 +12,7 @@ The overlaywindow module is a Jython module that contains classes to draw overla
 ### OverlayWindow ###
 
 This is an abstract base class to show a region on the screen. Subclasses must implement the methods prepareShowRegion() to prepare the overlay window for drawing, and paint(graphics) (specified in javax.swing.Jwindow) to draw the overlay window.
-```
+```python
 from seagull.overlaywindow import OverlayWindow
 
 # shows a region by drawing its outline in red
@@ -35,7 +35,7 @@ class SimpleOverlayWindow(OverlayWindow):
         graphics.drawRect(0, 0, w-1, h-1)
 ```
 To show a region on the screen, create an overlay window instance and call the showRegion method:
-```
+```python
 overlay_window = SimpleOverlayWindow()
 overlay_window.showRegion(region, duration = 3)
 ```
@@ -44,7 +44,7 @@ If a duration is specified, the overlay window automatically disappears from the
 ### DimOverlayWindow ###
 
 This is a subclass of OverlayWindow that shows a region by dimming the screen around the region and drawing a cross in the center of the region.
-```
+```python
 from seagull.overlaywindow import DimOverlayWindow
 
 overlay_window = DimOverlayWindow()
@@ -54,7 +54,7 @@ overlay_window.showRegion(region, duration = 3)
 ### OutlineOverlayWindow ###
 
 This is a subclass of OverlayWindow that shows a region by drawing its outline as a red rectangle and drawing a horizontal and vertical line through the center of the region.
-```
+```python
 from seagull.overlaywindow import OutlineOverlayWindow
 
 overlay_window = OutlineOverlayWindow()
