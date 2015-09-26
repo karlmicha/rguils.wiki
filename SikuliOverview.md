@@ -1,6 +1,4 @@
-﻿#summary An overview of Sikuli
-
-# Introduction #
+﻿# Introduction #
 
 [Sikuli](http://sikuli.org/) is a tool to automate GUIs (graphical user interfaces). Sikuli uses images of GUI elements (e.g. buttons) and [open source computer vision algorithms](http://opencv.willowgarage.com/) to locate them on the screen in order to interact with them.
 

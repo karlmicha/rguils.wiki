@@ -1,7 +1,4 @@
-﻿#summary RGUILS module to model dialogue window hierarchies
-#labels Documentation
-
-# Introduction #
+﻿# Introduction #
 
 The dialoguewindow module contains classes to model hierarchies of dialogue windows. The DialogueWindow class models a dialogue window with an optional parent window and optional child windows. It opens and closes a dialogue window and any dependent window if necessary and keeps track of which windows are open. The Confirm class is a subclass of DialogueWindow that models a simple modal window.
 

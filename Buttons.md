@@ -1,7 +1,4 @@
-﻿#summary RGUILS module to model sets of buttons
-#labels Documentation
-
-# Introduction #
+﻿# Introduction #
 
 The buttons module provides an object-oriented API to interact with buttons in a robust way.
 

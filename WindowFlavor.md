@@ -1,7 +1,4 @@
-﻿#summary RGUILS module to define window properties
-#labels Documentation
-
-# Introduction #
+﻿# Introduction #
 
 The windowflavor module defines window properties that depend on the operating system and version. It's main purpose is to import properties from one of the operating system specific modules.
 

@@ -1,7 +1,4 @@
-﻿#summary RGUILS module with constants for Windows XP specific properties
-#labels Documentation, Windows
-
-# Introduction #
+﻿# Introduction #
 
 The windowsxp module defines constants for Windows XP specific properties, such as paths and window properties. It should not be used directly, use the windowflavor module instead.
 

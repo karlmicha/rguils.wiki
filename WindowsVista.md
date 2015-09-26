@@ -1,7 +1,4 @@
-﻿#summary RGUILS module with constants for Windows Vista specific properties
-#labels Documentation, Windows
-
-# Introduction #
+﻿# Introduction #
 
 The windowsvista module defines constants for Windows Vista specific properties, such as paths and window properties. It should not be used directly, use the windowflavor module instead.
 

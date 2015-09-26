@@ -1,7 +1,4 @@
-﻿#summary RGUILS module to model windows for GUI automation
-#labels Documentation
-
-# Introduction #
+﻿# Introduction #
 
 The window module provides classes to model windows for GUI automation. It provides an object-oriented API to perform basic operations on windows, such as minimizing, maximizing, closing, and killing the application that owns a window.
 

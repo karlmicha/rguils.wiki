@@ -1,7 +1,4 @@
-﻿#summary Utility functions and classes for RGUILS
-#labels Documentation
-
-# Introduction #
+﻿# Introduction #
 
 The util module provides basic utility functions and classes for GUI automation with Sikuli.
 

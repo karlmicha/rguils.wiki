@@ -1,7 +1,4 @@
-﻿#summary RGUILS module with utility functions for Windows
-#labels Documentation,Windows
-
-# Introduction #
+﻿# Introduction #
 
 This module provides useful functions for GUI automation under Windows.
 ```python

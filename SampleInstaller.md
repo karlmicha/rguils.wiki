@@ -1,5 +1,3 @@
-
-
 # Introduction #
 
 In this short tutorial we will demonstrate the main ideas behind RGUILS by automating the [Sikuli](http://sikuli.org) installer GUI.

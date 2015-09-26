@@ -1,7 +1,4 @@
-﻿#summary RGUILS module to draw overlay windows for debugging
-#labels Documentation
-
-# Introduction #
+﻿# Introduction #
 
 The overlaywindow module is a Jython module that contains classes to draw overlay windows on the screen. It uses javax.swing and java.awt.
 

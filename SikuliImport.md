@@ -1,7 +1,4 @@
-﻿#summary RGUILS package to import symbols from Sikuli projects
-#labels Documentation
-
-# Importing images from Sikuli projects #
+﻿# Importing images from Sikuli projects #
 
 The sikuliimport package provides a mechanism to import symbols, especially image constants, from Sikuli projects into python modules.
 

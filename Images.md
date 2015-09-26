@@ -1,7 +1,4 @@
-﻿#summary RGUILS module for collections of GUI images
-#labels Documentation
-
-# Introduction #
+﻿# Introduction #
 
 The images module imports images of buttons, checkboxes and radio buttons from Sikuli projects and creates dictionaries in the form required by the classes to automate [Buttons](Buttons), [Checkboxes](Checkboxes) and radio buttons. The type of image (i.e. whether it is a button, a checkbox, etc.), the button label (e.g. OK, Cancel, Next) and the button state (enabled/disabled, checked/unchecked) is derived from the name of the constant with the image filename. For example, the following constant in a Sikuli project indicates a Next button with focus (the focus is ignored here):
 ```python

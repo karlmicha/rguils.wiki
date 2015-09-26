@@ -1,7 +1,4 @@
-﻿#summary Installing and using RGUILS
-#labels Featured
-
-# Introduction #
+﻿# Introduction #
 
 RGUILS (**R**obust **GUI** automation **L**ibrary for **S**ikuli, pronounced as _rogels_ or _ragils_) is a python library that provides an object-oriented API to interact with common GUI elements, such as buttons, checkboxes, windows and dialogue hierarchies. RGUILS uses [Sikuli Script](http://sikuli.org/) to interact with GUIs. RGUILS has been designed to make GUI automation and testing easier and more robust.
 

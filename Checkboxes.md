@@ -1,7 +1,4 @@
-﻿#summary RGUILS module to model checkboxes and radio buttons
-#labels Documentation
-
-# Introduction #
+﻿# Introduction #
 
 The checkboxes module provides an object-oriented API to model rows and columns of checkboxes, radio buttons, and similar elements in a robust way.
 
