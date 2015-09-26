@@ -19,11 +19,11 @@ installer.install()                        # start installation
 installer.wait_until_finished()
 installer.finish()                         # close installer
 ```
-All images in this tutorial were taken on a Windows XP system, but the principles outlined here are mostly system independent. You should have some familiarity with Sikuli (you may want to read the SikuliOverview first). The article about [RobustGUIAutomation](RobustGUIAutomation) is recommended for further reading.
+All images in this tutorial were taken on a Windows XP system, but the principles outlined here are mostly system independent. You should have some familiarity with Sikuli (you may want to read the [Sikuli overview](SikuliOverview) first). The article about [robust GUI automation](RobustGUIAutomation) is recommended for further reading.
 
 # Collecting images #
 
-We shall start by collecting images of the installer buttons and other GUI elements that we want to interact with through Sikuli. For this, we shall use the Sikuli IDE and create a project in which we merely assign the images to constants, so we can later import them using the SikuliImport module. In this tutorial we choose the name of the Sikuli project to be _installerimages_.
+We shall start by collecting images of the installer buttons and other GUI elements that we want to interact with through Sikuli. For this, we shall use the Sikuli IDE and create a project in which we merely assign the images to constants, so we can later import them using the [SikuliImport](SikuliImport) module. In this tutorial we choose the name of the Sikuli project to be _installerimages_.
 
 In order for RGUILS to determine the location of the installer window on the screen, we need an anchor image, i.e. a portion of the installer window that is unique to the installer window.
 
@@ -48,7 +48,7 @@ Note the naming scheme. The constants `IMG_BUTTON_`_NAME_`*`, `IMG_DISABLED_BUTT
 
 # Importing images #
 
-The SikuliImport and [Images](Images) modules make it easy to import images from a Sikuli project into our own sample installer module. All we have to do is create a settings.py file and place it in the sikuliimport directory:
+The [SikuliImport](SikuliImport) and [Images](Images) modules make it easy to import images from a Sikuli project into our own sample installer module. All we have to do is create a settings.py file and place it in the sikuliimport directory:
 ```python
 """settings.py
    put this file in the sikuliimport directory
@@ -427,4 +427,4 @@ This tutorial has shown how to develop an object-oriented API to access and cont
 
 We have not covered all of the functionality offered by the installer. We focused on installing but did not touch on removing or altering an installation (also we skipped the installation path configuration). Most of these are straightforward to add.
 
-You may have wondered how it is possible to do an automated installation of Sikuli using Sikuli (or Sikuli Script, to be more precise) if Sikuli is not (yet) installed on your machine. For this example, simply install Sikuli manually, then copy the whole installation folder to a new folder, and uninstall Sikuli. You can run Sikuli out of the copied folder, even if it is not officially installed on your computer. Also see the installation instructions in GettingStarted.
+You may have wondered how it is possible to do an automated installation of Sikuli using Sikuli (or Sikuli Script, to be more precise) if Sikuli is not (yet) installed on your machine. For this example, simply install Sikuli manually, then copy the whole installation folder to a new folder, and uninstall Sikuli. You can run Sikuli out of the copied folder, even if it is not officially installed on your computer. Also see the installation instructions in [GettingStarted](GettingStarted).

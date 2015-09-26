@@ -2,7 +2,7 @@
 
 RGUILS (**R**obust **GUI** automation **L**ibrary for **S**ikuli, pronounced as _rogels_ or _ragils_) is a python library that provides an object-oriented API to interact with common GUI elements, such as buttons, checkboxes, windows and dialogue hierarchies. RGUILS uses [Sikuli Script](http://sikuli.org/) to interact with GUIs. RGUILS has been designed to make GUI automation and testing easier and more robust.
 
-To learn more about Sikuli, read the SikuliOverview. To learn how to use RGUILS, read the SampleInstaller tutorial. For a more in-depth discussion of GUI automation issues, read the article about [robust GUI automation](RobustGUIAutomation).
+To learn more about Sikuli, read the [Sikuli overview](SikuliOverview). To learn how to use RGUILS, read the [SampleInstaller](SampleInstaller) tutorial. For a more in-depth discussion of GUI automation issues, read the article about [robust GUI automation](RobustGUIAutomation).
 
 # Installation #
 
@@ -19,20 +19,20 @@ The sikuli-script.bat Windows batch file can be used to run a Sikuli script file
 ```
 C:\Documents and Settings\username\Sikuli>"\Program Files\Sikuli\sikuli-script.bat" foo.sikuli
 ```
-For more information see the SikuliOverview.
+For more information see the [Sikuli overview](SikuliOverview).
 
 # List of RGUILS modules #
 
   * [Buttons](Buttons): classes to model sets of buttons
   * [Checkboxes](Checkboxes): classes to model sets of checkboxes and radio buttons
-  * DialogueWindow: classes to model dialogue window hierarchies
+  * [DialogueWindow](DialogueWindow): classes to model dialogue window hierarchies
   * [Images](Images): creates dictionary objects with button images imported from Sikuli projects
-  * OverlayWindow: classes to display overlay windows for debugging
+  * [OverlayWindow](OverlayWindow): classes to display overlay windows for debugging
   * [Util](Util): utility functions and classes
   * [Window](Window): an object-oriented API to interact with application windows
-  * WindowFlavor: OS specific window properties
+  * [WindowFlavor](WindowFlavor): OS specific window properties
   * [WindowsXP](WindowsXP): definitions for Windows XP
-  * WindowsVista: definitions for Windows Vista
+  * [WindowsVista](WindowsVista): definitions for Windows Vista
   * [Windows7](Windows7): definitions for Windows 7
-  * WindowsUtil: utility functions for Windows operating systems
-  * SikuliImport: import images and other symbols from Sikuli projects
+  * [WindowsUtil](WindowsUtil): utility functions for Windows operating systems
+  * [SikuliImport](SikuliImport): import images and other symbols from Sikuli projects

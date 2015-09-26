@@ -81,4 +81,4 @@ buttonlist.update_buttons()
 
   * [Checkboxes](Checkboxes)
   * [Images](Images)
-  * SikuliImport
+  * [SikuliImport](SikuliImport)

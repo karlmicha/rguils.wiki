@@ -27,7 +27,7 @@ IMG_BUTTONS = {
     'back' : ['1274999069194.png', '1274999098834.png', '1274999116678.png']
 }
 ```
-(the SikuliImport module expands image filenames to absolute pathnames, but for readability only the filenames are shown).
+(the [SikuliImport](SikuliImport) module expands image filenames to absolute pathnames, but for readability only the filenames are shown).
 
 To use button images:
 ```python

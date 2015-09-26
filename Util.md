@@ -350,7 +350,7 @@ if getShowRegions():
 
 ### showRegion ###
 
-Shows the outline and center of a region on the screen for 2 seconds, or for the specified amount of time. Useful for debugging matches. It uses the OutlineOverlayWindow class from the OverlayWindow module.
+Shows the outline and center of a region on the screen for 2 seconds, or for the specified amount of time. Useful for debugging matches. It uses the OutlineOverlayWindow class from the [OverlayWindow](OverlayWindow) module.
 ```python
 match = find('image.png')
 showRegion(match)                # show outline for 2 seconds

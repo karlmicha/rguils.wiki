@@ -1,6 +1,6 @@
 ﻿# Introduction #
 
-This document explains some of the challenges that GUI automation with Sikuli, and GUI automation in general, present. If you are not familiar with Sikuli, read the [SikuliOverview](SikuliOverview) first.
+This document explains some of the challenges that GUI automation with Sikuli, and GUI automation in general, present. If you are not familiar with Sikuli, read the [Sikuli overview](SikuliOverview) first.
 
 # GUI automation challenges #
 

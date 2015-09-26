@@ -32,7 +32,7 @@ Sikuli scripts can be run from the command line using the sikuli-script.bat batc
 
 You can import python modules (other than the Python standard library modules) into a Sikuli script by adding the folder that contains the module to your python path. If you install the `userlib.py` module, your Sikuli project folder and all project folders in it are automatically added to the python path (see [GettingStarted#Installation](GettingStarted#Installation)).
 
-You can import a Sikuli project into your own python modules by adding the Sikuli project folder pathname to your python path. If you define constants for the images in a Sikuli project, you can import these constants to use the images in other python modules. However, because Sikuli puts only relative image filenames in the project script, you have to make the filenames absolute so that Sikuli Script can find them. If you use the SikuliImport package, any imported constants representing Sikuli images are automatically converted to absolute filenames.
+You can import a Sikuli project into your own python modules by adding the Sikuli project folder pathname to your python path. If you define constants for the images in a Sikuli project, you can import these constants to use the images in other python modules. However, because Sikuli puts only relative image filenames in the project script, you have to make the filenames absolute so that Sikuli Script can find them. If you use the [SikuliImport](SikuliImport) package, any imported constants representing Sikuli images are automatically converted to absolute filenames.
 
 # Essential Sikuli concepts #
 
