@@ -4,7 +4,7 @@
 
 In this short tutorial we will demonstrate the main ideas behind RGUILS by automating the [Sikuli](http://sikuli.org) installer GUI.
 
-![http://rguils.googlecode.com/svn/wiki/images/sikuliinstaller.jpg](http://rguils.googlecode.com/svn/wiki/images/sikuliinstaller.jpg)
+![sikuliinstaller](images/sikuliinstaller.jpg)
 
 The goal here is to create an object-oriented API to access the installer GUI, rather than just automating fixed UI interaction sequences. With the API it becomes very easy to automate any sequence of actions in a simple and robust way. Here's an example:
 ```
@@ -29,7 +29,7 @@ We shall start by collecting images of the installer buttons and other GUI eleme
 
 In order for RGUILS to determine the location of the installer window on the screen, we need an anchor image, i.e. a portion of the installer window that is unique to the installer window.
 
-![http://rguils.googlecode.com/svn/wiki/images/sikuliide1.jpg](http://rguils.googlecode.com/svn/wiki/images/sikuliide1.jpg)
+![sikuliide1](images/sikuliide1.jpg)
 
 Next, we capture images of all the buttons that exist in the installer window. There are five buttons in the installer window (for this tutorial we use only buttons that are used for installing Sikuli and ignore buttons for removing or changing an installation): Back, Next, Cancel, Install and Finish. In addition, the confirmation popup window contains two buttons, Yes and No.
 
@@ -40,11 +40,11 @@ We collect images of each button in all possible states. To capture a button in 
   * To remove the focus from a button, move it to another button using the Tab key or by clicking on it and dragging the mouse key off it. If there is no other button that can get the focus, bring another window to the front but don't let it cover the button.
   * To change the border color to orange, hover the mouse pointer over the button. In order to capture the button with the orange border, you must first click the camera icon in the Sikuli IDE, and in the two seconds before the Sikuli IDE captures your screen hover the mouse pointer over the button. Don't worry, the mouse pointer is not captured.
 
-![http://rguils.googlecode.com/svn/wiki/images/sikuliide2.jpg](http://rguils.googlecode.com/svn/wiki/images/sikuliide2.jpg)
+![sikuliide2](images/sikuliide2.jpg)
 
 Finally, the Configure Shortcuts page contains checkboxes to select where shortcuts to the Sikuli IDE should be created by the installer, so we take images of them as well:
 
-![http://rguils.googlecode.com/svn/wiki/images/sikuliide3.jpg](http://rguils.googlecode.com/svn/wiki/images/sikuliide3.jpg)
+![sikuliide3](images/sikuliide3.jpg)
 
 Note the naming scheme. The constants `IMG_BUTTON_`<i>NAME</i>`*`, `IMG_DISABLED_BUTTON_`<i>NAME</i>`*`, `IMG_CHECKED_BOX*` and `IMG_UNCHECKED_BOX*` are used by the [Images](Images.md) module to create dictionaries with images that can be used to create instances of [Buttons](Buttons.md) and [Checkboxes](Checkboxes.md).
 

@@ -17,7 +17,7 @@ Sikuli's visual scripting promises to make GUI automation very easy. However, in
 
 Let's say you are automating some wizard with three buttons labeled "Next", "Back" and "Cancel" and you want to click the Next button:
 
-![http://rguils.googlecode.com/svn/wiki/images/installerwindow.png](http://rguils.googlecode.com/svn/wiki/images/installerwindow.png)
+![installer window](images/installerwindow.png)
 
 The most naive approach would be to take an image of the Next button (using the Sikuli IDE) and call the click function:
 ```
@@ -26,10 +26,10 @@ click('next_button.png')
 But when you run the script, Sikuli clicks on the Back button. Why is this? Remember that Sikuli finds the best match, i.e. the region with the same size as the image that maximizes the similarity between the region's visual content and the image. Apparently the Back button looks more similar to your image than the Next button.
 
 The problem is that buttons look different depending on their state, i.e. whether the button has focus or not, the window that contains the button has focus or not, the mouse is over the button or not, the button is enabled or disabled, etc. For example, in Windows XP the border color of a standard button changes depending on focus and mouse over:
-  * <img src='http://rguils.googlecode.com/svn/wiki/images/next.png' align='middle'>
-<ul><li><img src='http://rguils.googlecode.com/svn/wiki/images/next_focus.png' align='middle'> (button has focus)<br>
-</li><li><img src='http://rguils.googlecode.com/svn/wiki/images/next_mouse_over.png' align='middle'> (mouse over button)<br>
-</li><li><img src='http://rguils.googlecode.com/svn/wiki/images/next_disabled.png' align='middle'> (button is disabled)<br>
+  * ![next](images/next.png)
+<ul><li>![next focus](images/next_focus.png) (button has focus)<br>
+</li><li>![next mouse over](images/next_mouse_over.png) (mouse over button)<br>
+</li><li>![next disabled](images/next_disabled.png) (button is disabled)<br>
 If the Next button in the wizard has focus but in your image it doesn't, then the Back button might look more similar to your image than the Next button. A human user would most likely not make that mistake because as humans we use the button label to identify the correct button and abstract from the border color, but Sikuli (or the image matching algorithm it uses) has no concept of characters; it just sees a rectangular area of pixels.</li></ul>
 
 Then why not use multiple images of the Next button, one with a thin black border, one with a blue border and one with an orange border. We let Sikuli find the best match for each image and then pick the match with the highest score:<br>
@@ -120,7 +120,7 @@ Missed matches and spurious matches may be artifacts of the image matching algor
 
 Sometimes the target image is in a fixed region on a screen, for example when clicking on an icon in the Windows taskbar. Suppose a script wants to open the Windows start menu:<br>
 <br>
-<img src='http://rguils.googlecode.com/svn/wiki/images/taskbar.png' />
+![taskbar](images/taskbar.png)
 
 <pre><code>taskbar_region = Region(0, SCREEN.getH() - 31, SCREEN.getW(), 31)<br>
 taskbar_region.click('windows_start.png')<br>
@@ -135,14 +135,14 @@ Note that Sikuli itself has no concept of an application window. Sikuli treats t
 </li><li>An event listener in the application receives the event and calls an event handler that updates the window state and/or processes the event according to the application logic.<br>
 For the purpose of automating an application, this means we cannot rely on Sikuli to obtain information about the (location and size of the) current application window, but we can use Sikuli to find the window on the screen. If the application window contains a logo or some other identifiable image of sufficient size, its location on the screen can be determined relatively reliably by searching for that image. Assuming that the window size is fixed and known, a region can then be created with the size of the window and a location relative to the logo or other image.</li></ol>
 
-<img src='http://rguils.googlecode.com/svn/wiki/images/installerwindow_anchor.png' />
+![installer window anchor](images/installerwindow_anchor.png)
 
 <pre><code>anchor_match = find('applogo.png')<br>
 window_region = Region(anchor_match.getX() - 2, anchor_match.getY() - 30, 499, 392)<br>
 </code></pre>
 If the target element is known to be within a specific part of the application window (e.g. in the title bar or in the lower half of the window), we can create another region as a subregion of the window region and with a location relative to the location of the window region.<br>
 <br>
-<img src='http://rguils.googlecode.com/svn/wiki/images/installerwindow_regions.png' />
+![installer window regions](images/installerwindow_regions.png)
 
 <pre><code># title bar is 30 pixels from the top of the window<br>
 titlebar_region = Region(window_region.getX(), window_region.getY(),<br>
