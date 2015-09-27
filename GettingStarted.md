@@ -10,7 +10,7 @@ The following instructions are for Windows:
   1. Download and install Sikuli from http://sikuli.org/
   1. Create a folder for Sikuli projects. RGUILS assumes that this folder is called _Sikuli_ and is located in your home directory (`C:\Documents and Settings\{username}\Sikuli` in Windows XP, `C:\Users\{username}\Sikuli` in Windows Vista and 7).
   1. Check out RGUILS and put the contents of the src/python folder (seagull, sikuliimport) into your Sikuli projects folder.
-  1. Copy the following files from the resources folder to the Sikuli IDE installation folder (C:\Program Files\Sikuli): sikuli-script.bat, sikuli-shell.bat, userlib.py
+  1. Copy the following files from the resources folder to the Sikuli IDE installation folder (`C:\Program Files\Sikuli`): sikuli-script.bat, sikuli-shell.bat, userlib.py
   1. If your Sikuli projects folder is not in the default location (see above), edit userlib.py in the Sikuli IDE installation folder and set the USERLIBDIR variable to point to your Sikuli projects folder.
 
 # Running #
